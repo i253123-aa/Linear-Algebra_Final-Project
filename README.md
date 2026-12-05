@@ -1,129 +1,152 @@
-# Linear Algebra Semester Project — Fall 2026
+# Linear Algebra Fall 2026 – Semester Project
 
-**Linear Regression & the Rayleigh Quotient**
-
-This repository contains the implementation and analysis of two major applications of Linear Algebra, developed as part of the Fall 2026 Linear Algebra semester project.
-
-The project explores numerical methods, matrix decompositions, optimization techniques, and eigenvalue-based algorithms through practical implementations in Python.
+**Project Title:** Linear Regression & the Rayleigh Quotient
 
 ## Project Overview
 
-The project is divided into two independent parts.
+This project explores two major applications of linear algebra:
 
-### Part A — Linear Regression from Scratch
+- **Part A – Linear Regression:** Implementation of linear regression from scratch using Normal Equations, Modified Gram–Schmidt QR Decomposition, and Batch Gradient Descent. Results are compared with Scikit-learn.
+- **Part B – Rayleigh Quotient:** Implementation and application of the Rayleigh Quotient, Power Iteration, Rayleigh Quotient Iteration (RQI), Principal Component Analysis (PCA), Fisher's Linear Discriminant (LDA), and Spectral Graph Partitioning.
 
-Implementation of linear regression using fundamental Linear Algebra concepts, with the Auto MPG dataset.
+## Project Structure
 
-Topics covered:
+```text
+Linear-Algebra_Final-Project/
+│
+├── part A.ipynb
+├── part B.ipynb
+├── README.md
+├── requirements.txt
+└── report.pdf
+```
 
-- Data preprocessing and feature standardization
-- One-hot encoding and design matrices
-- Normal Equations
-- Modified Gram–Schmidt QR Decomposition
-- Back Substitution
-- Batch Gradient Descent
-- Numerical stability and condition numbers
-- Model evaluation and comparison with Scikit-learn
-- Residual analysis and geometric interpretation of linear regression
+## Technologies and Libraries
 
-### Part B — Rayleigh Quotient and Its Applications
-
-Exploration of the Rayleigh Quotient and its applications using the Wine dataset.
-
-Topics covered:
-
-- Rayleigh Quotient and its mathematical properties
-- Power Iteration
-- Rayleigh Quotient Iteration (RQI)
-- Principal Component Analysis (PCA)
-- Fisher's Linear Discriminant Analysis (LDA)
-- Between-class and within-class scatter matrices
-- Spectral Graph Partitioning
-- Graph Laplacians and Fiedler Vectors
-
-## Datasets
-
-The project uses two datasets:
-
-| Dataset | Application |
-|---|---|
-| Auto MPG | Linear Regression |
-| Wine | Rayleigh Quotient, PCA, LDA, and Spectral Partitioning |
-
-## Technologies & Libraries
-
-- Python 3.10+
+- Python 3.10 or later
 - NumPy
 - Pandas
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
 
-## Project Structure
-
-```text
-linear-algebra-semester-project/
-│
-├── part A.ipynb
-├── part B.ipynb
-├── report.pdf
-├── requirements.txt
-└── README.md
-```
-
-## Getting Started
+## Installation and Setup
 
 ### 1. Clone the Repository
 
-```bash
-git clone <repository-url>
-cd linear-algebra-semester-project
+```powershell
+git clone https://github.com/i253123-aa/Linear-Algebra_Final-Project.git
 ```
 
-### 2. Create a Virtual Environment (Optional)
+### 2. Navigate to the Project Directory
 
-```bash
-python -m venv .venv
+```powershell
+cd Linear-Algebra_Final-Project
 ```
 
-Activate it on Windows:
+### 3. Create a Virtual Environment
 
-```bash
-.venv\Scripts\activate
+```powershell
+py -3 -m venv .venv
 ```
 
-### 3. Install Dependencies
+### 4. Activate the Virtual Environment
 
-```bash
-pip install -r requirements.txt
+For Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Run the Project
+If PowerShell blocks script execution, run:
 
-Open the notebooks using Jupyter Notebook:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
 
-```bash
+Then activate the environment again:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 5. Install Dependencies
+
+```powershell
+py -m pip install --upgrade pip
+py -m pip install -r requirements.txt
+```
+
+## Running the Project
+
+The project consists of two independent Jupyter notebooks.
+
+### Part A – Linear Regression
+
+Open and run:
+
+```text
+part A.ipynb
+```
+
+This notebook covers:
+
+- Auto MPG dataset preparation and preprocessing.
+- Normal Equations.
+- Modified Gram–Schmidt QR Decomposition.
+- Batch Gradient Descent.
+- Comparison with Scikit-learn Linear Regression.
+- Model evaluation and residual diagnostics.
+
+### Part B – Rayleigh Quotient
+
+Open and run:
+
+```text
+part B.ipynb
+```
+
+This notebook covers:
+
+- Rayleigh Quotient properties.
+- Power Iteration and Rayleigh Quotient Iteration.
+- Principal Component Analysis (PCA).
+- Fisher's Linear Discriminant (LDA).
+- Spectral Graph Partitioning.
+
+### Opening Jupyter Notebook
+
+If Jupyter Notebook is installed, run:
+
+```powershell
 jupyter notebook
 ```
 
-Run `part A.ipynb` and `part B.ipynb` sequentially to reproduce the implementations, results, and visualizations.
+Alternatively, open the project folder in Visual Studio Code and use its Jupyter Notebook support.
 
-## Implementation Guidelines
+**Important:** Run each notebook from top to bottom to reproduce the results and visualizations.
 
-The project emphasizes implementing mathematical algorithms from scratch rather than relying entirely on pre-built machine learning functions.
+## Datasets
 
-NumPy is used for permitted matrix operations and numerical computations, while Scikit-learn is used for specified comparisons and verification.
+**Part A:** Auto MPG dataset, loaded using Seaborn or the provided CSV dataset.
 
-Reproducibility is maintained using random state 42 and NumPy's random seed.
+**Part B:** Wine dataset, loaded using `sklearn.datasets.load_wine()`.
 
-## Academic Context
+An internet connection may be required when downloading datasets for the first time.
 
-**Course:** Linear Algebra — Fall 2026  
-**Institution:** National University of Computer and Emerging Sciences (FAST-NUCES)
+## Reproducibility
 
-**Project Title:** Linear Regression & the Rayleigh Quotient
+- Random seed: 42
+- Train/test split: 80/20
+- Random state: 42
+- Feature standardization is performed using training data statistics where applicable.
+
+## Academic Note
+
+The project implements the required mathematical algorithms manually using NumPy operations. Scikit-learn is used for dataset loading and comparison/verification where permitted by the project instructions.
 
 ---
 
-*This repository documents the practical application of Linear Algebra concepts through mathematical derivations, algorithm implementation, numerical experiments, and data analysis.*
+**Course:** Linear Algebra – Fall 2026  
+**Project:** Semester Project  
+**Topic:** Linear Regression & the Rayleigh Quotient
